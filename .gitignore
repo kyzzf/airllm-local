@@ -1,0 +1,22 @@
+# Environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Upstream clone & downloaded weights/shards
+vendor/
+models/
+cache/
+*.safetensors
+*.bin
+*.gguf
+*.pt
+
+# Secrets & OS junk
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
