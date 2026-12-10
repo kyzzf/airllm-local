@@ -1,6 +1,6 @@
 # airllm-local
 
-Local layer-streaming LLM runner built on [lyogavin/airllm](https://github.com/lyogavin/airllm) for RTX 3080 (10 GB VRAM), with all Hugging Face caches, temp files, and 4-bit split shards stored under gitignored `models/` and `cache/` on `M:\`.
+Local layer-streaming LLM runner built on [lyogavin/airllm](https://github.com/lyogavin/airllm) for RTX 3080 (10 GB VRAM), with filtered caches, temp, and 4-bit split shards ignoring `models/` and `cache/` on disk `M`.
 
 ## Commands
 
